@@ -16,13 +16,13 @@ The statically linked OpenXR loader includes JsonCpp. Its public-domain dedicati
 
 ## NVIDIA
 
-The downloadable release includes the signed NVIDIA DLSS runtime 310.9.1.0 and an NGX integration. These components remain subject to NVIDIA's license terms and are not covered by the W40KRT_VR MIT License.
+Previous releases included the signed NVIDIA DLSS runtime 310.9.1.0 and an NGX integration. These components remain subject to NVIDIA's license terms and are not covered by the W40KRT_VR MIT License.
 
 The optional OFXR provider uses the public D3D12 interface headers from NVIDIA Optical Flow SDK 5.0.7. Their permission notice is retained with the provider source. The provider dynamically loads the Optical Flow API from the installed NVIDIA display driver and does not redistribute an Optical Flow SDK binary.
 
 ## Optional OFXR provider
 
-The optional provider is based on **[OFXR Bridge](https://github.com/tig3rmast3r/OFXR-Bridge), created by tig3rmast3r**, and is distributed under **LGPL-3.0-or-later**. Its corresponding source and W40KRT_VR modifications are included under [`third_party/ofxr`](third_party/ofxr), together with its license and build information.
+The optional provider is based on **[OFXR Bridge](https://github.com/tig3rmast3r/OFXR-Bridge), created by tig3rmast3r**, and is distributed under **LGPL-3.0-or-later**. Its corresponding source and W40KRT_VR modifications remain available in the [source archive](https://github.com/Beren5556/W40KRT_VR-Downloads/tree/c78d8ec27e26d42e84d6f53acc79ebd8e098d3b0/third_party/ofxr), together with its license and build information.
 
 The provider uses AMD FidelityFX SDK Optical Flow components under AMD's MIT License. FidelityFX source is a build-time input and is not included in this repository; the required upstream version is documented with the provider source.
 

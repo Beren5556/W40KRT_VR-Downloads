@@ -1,4 +1,4 @@
-W40KRT_VR 0.9.81 beta
+W40KRT_VR — Notices for previous releases
 
 Original W40KRT_VR code:
   Copyright (c) 2026 Beren5556. MIT License; see LICENSE.
@@ -23,7 +23,7 @@ Optional OFXR provider:
   Based on OFXR Bridge, created by tig3rmast3r.
   https://github.com/tig3rmast3r/OFXR-Bridge
   LGPL-3.0-or-later; corresponding source and W40KRT_VR modifications are
-  included under ../../third_party/ofxr and in the release archive.
+  available at https://github.com/Beren5556/W40KRT_VR-Downloads/tree/c78d8ec27e26d42e84d6f53acc79ebd8e098d3b0/third_party/ofxr
   Uses Khronos OpenXR headers, AMD FidelityFX SDK Optical Flow components
   under the AMD MIT License, and public NVIDIA Optical Flow interface headers
   under their retained permission notice. Full notices accompany the source
