@@ -15,7 +15,7 @@ PC VR · OpenXR · Mandos de movimiento · Inglés y castellano
 </div>
 
 > [!NOTE]
-> **Ya puedes consultar los manuales de la versión 1.0. El instalador aún no está disponible para descargar.** · [PDF](Manuales/Manual-WRTVR-ES.pdf)
+> **[Descargar W40KRT1.0.zip](https://github.com/Beren5556/W40KRT_VR-Downloads/releases/download/v1.0/W40KRT1.0.zip)** · [PDF](Manuales/Manual-WRTVR-ES.pdf)
 
 Inclínate sobre el campo de batalla para ver qué hay detrás de una columna. Gira la escena con las dos manos, baja hasta la altura de tu personaje y comprueba si un compañero se cruza en la línea de tiro. Cuando tengas claro el disparo, vuelve a la vista cenital y da la orden.
 

@@ -15,7 +15,7 @@ PC VR · OpenXR · Manettes VR · Anglais et espagnol
 </div>
 
 > [!NOTE]
-> **Les manuels de la version 1.0 sont disponibles. Le programme d’installation n’est pas encore disponible au téléchargement.** · [PDF](Manuales/Manual-WRTVR-FR.pdf)
+> **[Télécharger W40KRT1.0.zip](https://github.com/Beren5556/W40KRT_VR-Downloads/releases/download/v1.0/W40KRT1.0.zip)** · [PDF](Manuales/Manual-WRTVR-FR.pdf)
 
 Penchez-vous sur le champ de bataille pour voir qui se cache derrière un pilier. Tournez toute la scène avec les deux mains, déposez-vous au niveau des yeux de votre personnage et vérifiez si un compagnon est debout dans la ligne de feu. Puis retournez à la vue aérienne et prenez la photo.
 

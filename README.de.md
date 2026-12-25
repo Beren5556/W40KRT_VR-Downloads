@@ -15,7 +15,7 @@ PC VR · OpenXR · Bewegungscontroller · Englisch und Spanisch
 </div>
 
 > [!NOTE]
-> **Die Handbücher für Version 1.0 sind verfügbar. Das Installationsprogramm steht noch nicht zum Download bereit.** · [PDF](Manuales/Manual-WRTVR-DE.pdf)
+> **[Herunterladen W40KRT1.0.zip](https://github.com/Beren5556/W40KRT_VR-Downloads/releases/download/v1.0/W40KRT1.0.zip)** · [PDF](Manuales/Manual-WRTVR-DE.pdf)
 
 Lehnen Sie sich über das Schlachtfeld, um zu sehen, wer sich hinter einer Säule versteckt. Drehen Sie die ganze Szene mit beiden Händen, fallen Sie auf die Augenhöhe Ihres Charakters und prüfen Sie, ob ein Begleiter in der Schusslinie steht. Kehren Sie dann zur Overhead-Ansicht zurück und machen Sie den Schuss.
 

@@ -15,7 +15,7 @@ PC VR · OpenXR · Motion controllers · English and Spanish
 </div>
 
 > [!NOTE]
-> **The 1.0 manuals are available now. The installer is not yet available for download.** · [PDF](Manuales/Manual-WRTVR-EN.pdf)
+> **[Download W40KRT1.0.zip](https://github.com/Beren5556/W40KRT_VR-Downloads/releases/download/v1.0/W40KRT1.0.zip)** · [PDF](Manuales/Manual-WRTVR-EN.pdf)
 
 Lean over the battlefield to see who is hiding behind a pillar. Turn the whole scene with both hands, drop down to your character’s eye level and check whether a companion is standing in the line of fire. Then return to the overhead view and take the shot.
 

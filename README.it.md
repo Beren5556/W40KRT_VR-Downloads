@@ -15,7 +15,7 @@ PC VR · OpenXR · Controller VR · Inglese e spagnolo
 </div>
 
 > [!NOTE]
-> **I manuali della versione 1.0 sono disponibili. Il programma di installazione non è ancora disponibile per il download.** · [PDF](Manuales/Manual-WRTVR-IT.pdf)
+> **[Scarica W40KRT1.0.zip](https://github.com/Beren5556/W40KRT_VR-Downloads/releases/download/v1.0/W40KRT1.0.zip)** · [PDF](Manuales/Manual-WRTVR-IT.pdf)
 
 Si appoggia sul campo di battaglia per vedere chi si nasconde dietro un pilastro. Girare l'intera scena con entrambe le mani, scendere al livello dell'occhio del tuo personaggio e controllare se un compagno è in piedi nella linea di fuoco. Poi torna alla vista panoramica e spara.
 
